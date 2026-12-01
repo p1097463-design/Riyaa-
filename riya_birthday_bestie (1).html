@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Riya! 🎀</title>
+<style>
+:root{--pink:#ffd9e8;--rose:#ff8fb8;--lav:#e8ddff;--ink:#59485d;--cream:#fffaf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:linear-gradient(135deg,#fff6fa,#f8f2ff 55%,#fffaf1);overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:12px;background:#fffaf0d9;backdrop-filter:blur(12px);border-bottom:1px solid #f3dce8}
+nav a{color:#765d78;text-decoration:none;font-size:.85rem;padding:8px 12px;border-radius:30px}nav a:hover{background:#ffe4ef}
+section{min-height:80vh;padding:80px 20px;display:grid;place-items:center}
+.wrap{width:min(900px,100%);margin:auto;text-align:center}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:#b47799;font-weight:bold}
+h1{font-size:clamp(3rem,10vw,6.5rem);line-height:.98;margin:18px 0;color:#d76f9d;text-shadow:3px 4px 0 #ffe2ed}
+h2{font-size:clamp(2rem,6vw,3.5rem);color:#bd719b;margin:10px 0 22px}
+p{font-size:1.08rem;line-height:1.7}
+.sub{max-width:620px;margin:0 auto 28px}
+.pill{display:inline-block;background:#fff;border:1px solid #f4dce8;padding:10px 17px;border-radius:30px;color:#a56e8b}
+.btn{background:linear-gradient(120deg,#ff9cbd,#c7a7f5);color:white;padding:14px 23px;border-radius:30px;box-shadow:0 8px 20px #dca5c755;font-weight:bold;transition:.2s}
+.btn:hover{transform:translateY(-3px);filter:saturate(1.1)}
+.card{background:#ffffffc9;border:1px solid #f5dce9;border-radius:26px;padding:25px;box-shadow:0 14px 35px #cfa9c51c}
+.hero{position:relative;overflow:hidden}
+.sticker{font-size:3rem;display:block;margin-bottom:10px}
+.float{position:absolute;opacity:.65;animation:drift 5s ease-in-out infinite;font-size:2rem}
+.f1{top:18%;left:8%}.f2{top:28%;right:9%;animation-delay:1s}.f3{bottom:15%;left:15%;animation-delay:2s}
+@keyframes drift{50%{transform:translateY(-18px) rotate(10deg)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:28px}
+.tile{background:#fff;border:1px solid #f5dfeb;border-radius:22px;padding:23px;min-height:170px}
+.tile b{display:block;font-size:1.12rem;margin:9px 0;color:#b96e96}
+.bigemoji{font-size:2.4rem}
+.secret{display:none;margin:22px auto 0;max-width:600px;animation:pop .4s ease}
+.secret.show{display:block}
+@keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+.giftrow{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin:25px 0}
+.gift{font-size:3.2rem;background:#fff;border:2px dashed #e9b8d0;border-radius:22px;width:100px;height:100px}
+.gift:hover{transform:rotate(-5deg) scale(1.06)}
+#giftMessage{min-height:65px;font-weight:bold;color:#b76c96}
+footer{text-align:center;padding:30px;color:#a88ba2;font-size:.9rem}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:10}
+@media(max-width:600px){section{min-height:75vh;padding:65px 17px}nav{gap:2px}nav a{padding:7px 9px;font-size:.78rem}.card{padding:20px}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<nav>
+<a href="#home">Home</a><a href="#reasons">Good things</a><a href="#note">A note</a><a href="#game">Surprise</a><a href="#wish">Wish</a>
+</nav>
+
+<section id="home" class="hero">
+<span class="float f1">🌷</span><span class="float f2">✨</span><span class="float f3">🎀</span>
+<div class="wrap">
+<div class="pill">A little birthday corner made just for you</div>
+<span class="sticker">🎂🦋</span>
+<div class="eyebrow">Today is all about</div>
+<h1>Riya!</h1>
+<p class="sub">Happy Birthday! 🥳 Hope your day is full of laughter, lovely surprises, good food and all the little things that make you happy.</p>
+<button class="btn" onclick="celebrate()">Tap for a birthday blast ✨</button>
+<p style="font-size:.9rem;color:#a98aa1;margin-top:24px">Scroll down… there are a few surprises waiting for you ↓</p>
+</div>
+</section>
+
+<section id="reasons">
+<div class="wrap">
+<div class="eyebrow">A few reminders</div><h2>Things worth celebrating 🌸</h2>
+<p class="sub">A birthday is the perfect excuse to appreciate the good things about you.</p>
+<div class="grid">
+<div class="tile"><span class="bigemoji">☀️</span><b>Your energy</b><p>You bring your own vibe wherever you go. Keep shining in your own way.</p></div>
+<div class="tile"><span class="bigemoji">😂</span><b>Your sense of humour</b><p>May your days have unlimited laughs and zero boring moments.</p></div>
+<div class="tile"><span class="bigemoji">🌈</span><b>Your individuality</b><p>Never feel you have to be anyone else. Being yourself is pretty great.</p></div>
+</div>
+</div>
+</section>
+
+<section id="note">
+<div class="wrap">
+<div class="eyebrow">A small birthday message</div><h2>Hey Riya, 💌</h2>
+<div class="card">
+<p>Wishing you a year filled with new experiences, happy memories, unexpected wins and people who genuinely appreciate you.</p>
+<p>Keep laughing loudly, trying new things, chasing your goals and being unapologetically yourself. You deserve a really good year ahead!</p>
+<p><b>Have the happiest birthday! 🎀</b></p>
+</div>
+<button class="btn" style="margin-top:22px" onclick="reveal('extraNote')">One more thing…</button>
+<div id="extraNote" class="card secret"><span class="bigemoji">🧁</span><p>Official birthday rule: today you are allowed to eat extra cake, take a hundred photos and ignore all boring responsibilities. 😌</p></div>
+</div>
+</section>
+
+<section id="game">
+<div class="wrap">
+<div class="eyebrow">Tiny birthday game</div><h2>Pick a mystery gift 🎁</h2>
+<p class="sub">Choose any one. No wrong answers — it's your birthday!</p>
+<div class="giftrow">
+<button class="gift" aria-label="Gift one" onclick="openGift(0)">🎁</button>
+<button class="gift" aria-label="Gift two" onclick="openGift(1)">🎀</button>
+<button class="gift" aria-label="Gift three" onclick="openGift(2)">💝</button>
+</div>
+<div id="giftMessage" class="card">Your surprise will appear here ✨</div>
+</div>
+</section>
+
+<section id="wish">
+<div class="wrap">
+<div class="eyebrow">The final little surprise</div><h2>Make a birthday wish 🌟</h2>
+<p class="sub">Take a moment, think of something you really want this year, then press the button.</p>
+<div class="card">
+<div style="font-size:4rem">🕯️</div>
+<button class="btn" onclick="makeWish()">I've made my wish!</button>
+<div id="wishMessage" class="secret"><h2 style="font-size:2rem">May it come true! 💫</h2><p>Here's to a fresh chapter full of good surprises, courage, laughter and lovely memories.</p></div>
+</div>
+<p style="margin-top:30px;font-weight:bold;color:#c0789e">Happy Birthday once again, Riya! 🎂💗</p>
+</div>
+</section>
+<footer>Made with good vibes, cake and a little bit of ✨</footer>
+
+<script>
+const gifts=[
+"🎉 Surprise! Your next year comes with 365 fresh chances to make amazing memories.",
+"🍰 Birthday coupon unlocked: one guilt-free extra slice of cake. Redeem today!",
+"🌻 Reminder: you are doing better than you think. Keep going and keep being you!"
+];
+function reveal(id){document.getElementById(id).classList.toggle('show')}
+function openGift(i){document.getElementById('giftMessage').textContent=gifts[i];burst()}
+function makeWish(){document.getElementById('wishMessage').classList.add('show');burst()}
+const canvas=document.getElementById('confetti'),ctx=canvas.getContext('2d');let bits=[],running=false;
+function resize(){canvas.width=innerWidth;canvas.height=innerHeight}addEventListener('resize',resize);resize();
+function burst(){for(let i=0;i<130;i++)bits.push({x:innerWidth/2,y:innerHeight*.35,vx:(Math.random()-.5)*10,vy:Math.random()*-9-2,g:.18,s:3+Math.random()*5,a:1,h:Math.random()*360})}
+function celebrate(){burst();setTimeout(()=>document.querySelector('#reasons').scrollIntoView({behavior:'smooth'}),650)}
+function draw(){ctx.clearRect(0,0,canvas.width,canvas.height);bits=bits.filter(b=>b.a>.03&&b.y<canvas.height+20);bits.forEach(b=>{b.x+=b.vx;b.y+=b.vy;b.vy+=b.g;b.a*=.985;ctx.globalAlpha=b.a;ctx.fillStyle=`hsl(${b.h},85%,72%)`;ctx.fillRect(b.x,b.y,b.s,b.s*1.6)});ctx.globalAlpha=1;if(bits.length)requestAnimationFrame(draw);else running=false}
+const oldBurst=burst;
+burst=function(){oldBurst();if(!running){running=true;draw()}};
+</script>
+</body>
+</html>
